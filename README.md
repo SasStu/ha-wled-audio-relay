@@ -20,7 +20,7 @@ receives it on the Home Assistant host and sends every packet unchanged to each 
 
 Home Assistant OS is required.
 
-**From GitHub** (only while this repository is public): in the app store, open the menu >
+**From GitHub:** in the app store, open the menu >
 *Repositories*, add `https://github.com/SasStu/ha-wled-audio-relay`, then install
 "WLED Audio Sync Relay".
 
