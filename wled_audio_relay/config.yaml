@@ -1,0 +1,19 @@
+name: WLED Audio Sync Relay
+version: "1.0.0"
+slug: wled_audio_relay
+description: Relays WLED audio sync from Music Assistant to WLED devices in other subnets
+url: https://github.com/SasStu/ha-wled-audio-relay
+arch:
+  - aarch64
+  - amd64
+host_network: true
+options:
+  devices: []
+  log_level: info
+schema:
+  devices:
+    - host: str
+      port: port?
+  log_level: list(debug|info|warning|error)
+  listen_ip: str?
+  multicast_group: str?

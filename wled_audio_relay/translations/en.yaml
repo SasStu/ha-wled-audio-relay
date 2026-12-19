@@ -1,0 +1,24 @@
+configuration:
+  devices:
+    name: WLED devices
+    description: The WLED devices that should receive the audio sync packets.
+    fields:
+      host:
+        name: Host
+        description: IP address (recommended) or hostname of the WLED device.
+      port:
+        name: Port
+        description: >-
+          Port of the Music Assistant WLED zone. It must match the port in the
+          AudioReactive settings of the WLED device. Default is 11988.
+  log_level:
+    name: Log level
+    description: How much detail to write to the log.
+  listen_ip:
+    name: Listen IP
+    description: >-
+      Home Assistant IP address of the network to listen on. Leave empty to
+      select it automatically. Only needed with several network interfaces.
+  multicast_group:
+    name: Multicast group
+    description: Multicast address to listen on. WLED always uses 239.0.0.1, which is the default.
