@@ -1,0 +1,12 @@
+version: 2
+updates:
+  # Merging a base image update reaches users only after raising version in config.yaml.
+  - package-ecosystem: docker
+    directory: /wled_audio_relay
+    schedule:
+      interval: monthly
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
